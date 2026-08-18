@@ -1,0 +1,55 @@
+.operations-hero { position: relative; min-height: 32rem; height: 62svh; max-height: 42rem; display: flex; align-items: flex-end; color: var(--color-ivory); background: var(--color-green); }
+.operations-hero > img, .operations-hero__overlay { position: absolute; inset: 0; width: 100%; height: 100%; }
+.operations-hero > img { object-fit: cover; object-position: center 62%; }
+.operations-hero__overlay { background: linear-gradient(90deg, rgb(10 27 21 / 70%), rgb(10 27 21 / 22%)); }
+.operations-hero__content { position: relative; padding-bottom: clamp(3.5rem, 7vw, 6rem); }
+.operations-hero h1 { margin: .75rem 0 0; color: inherit; font-size: clamp(3rem, 6vw, 5.75rem); }
+
+.operations-feature { padding: clamp(4.5rem, 8vw, 7rem) 0; background: var(--color-ivory); }
+.operations-feature__grid { display: grid; grid-template-columns: minmax(18rem, .78fr) minmax(0, 1.22fr); gap: clamp(3rem, 8vw, 8rem); align-items: center; }
+.operations-feature__image { height: min(37rem, 64vw); overflow: hidden; }
+.operations-feature__image img, .operations-development__image img { width: 100%; height: 100%; object-fit: cover; }
+.operations-feature__content { max-width: 39rem; }
+.operations-page h2 { margin: 0 0 1.4rem; font-size: clamp(2.35rem, 4vw, 4rem); }
+.operations-page article > p:not(.eyebrow), .operations-feature__content > p:not(.eyebrow) { color: var(--color-muted); }
+.operations-list-label { margin: 1.7rem 0 .85rem; color: var(--color-charcoal) !important; font-size: .72rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+.operations-page ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem 1.5rem; margin: 0; padding: 0; list-style: none; }
+.operations-page li { position: relative; padding-left: 1rem; color: var(--color-muted); font-size: .9rem; }
+.operations-page li::before { content: ''; position: absolute; top: .72em; left: 0; width: .3rem; height: .3rem; border-radius: 50%; background: var(--color-gold); }
+
+.operations-development { color: var(--color-ivory); background: var(--color-green); }
+.operations-development__grid { display: grid; grid-template-columns: 1.08fr .92fr; min-height: 44rem; }
+.operations-development__content { display: flex; flex-direction: column; justify-content: center; padding: clamp(4rem, 7vw, 6rem) clamp(2rem, 7vw, 7rem) clamp(4rem, 7vw, 6rem) 0; }
+.operations-development__content article + article { margin-top: 2.75rem; padding-top: 2.75rem; border-top: 1px solid rgb(247 242 231 / 22%); }
+.operations-development h2 { color: inherit; }
+.operations-development article > p:not(.eyebrow) { color: rgb(247 242 231 / 72%); }
+.operations-development .operations-list-label { color: var(--color-ivory) !important; }
+.operations-development li { color: rgb(247 242 231 / 70%); }
+.operations-development__image { min-height: 32rem; margin-right: calc((100vw - min(100vw - 3rem, 78rem)) / -2); overflow: hidden; }
+
+.operations-practical { padding: clamp(4.5rem, 8vw, 7rem) 0; background: var(--color-sand); }
+.operations-practical__grid { display: grid; grid-template-columns: repeat(2, 1fr); border-top: 1px solid rgb(37 42 38 / 24%); }
+.operations-practical article { padding: clamp(2rem, 4vw, 3.5rem); border-right: 1px solid rgb(37 42 38 / 24%); }
+.operations-practical article:first-child { padding-left: 0; }
+.operations-practical article:last-child { border-right: 0; }
+
+@media (max-width: 850px) {
+  .operations-feature__grid, .operations-development__grid { grid-template-columns: 1fr; }
+  .operations-feature__image { height: 28rem; }
+  .operations-development__content { padding: 4.5rem 0; }
+  .operations-development__image { min-height: 25rem; margin-right: 0; }
+}
+
+@media (max-width: 600px) {
+  .operations-hero { min-height: 25rem; height: 52svh; }
+  .operations-hero__content { padding-bottom: 3rem; }
+  .operations-hero h1 { font-size: 2.8rem; }
+  .operations-feature__grid { gap: 2.75rem; }
+  .operations-feature__image { height: 23rem; }
+  .operations-page ul { grid-template-columns: 1fr; }
+  .operations-development__content { padding: 3.75rem 0; }
+  .operations-development__image { min-height: 20rem; }
+  .operations-practical__grid { grid-template-columns: 1fr; }
+  .operations-practical article { padding: 2rem 0 2.5rem; border-right: 0; border-bottom: 1px solid rgb(37 42 38 / 24%); }
+  .operations-practical article:last-child { border-bottom: 0; }
+}

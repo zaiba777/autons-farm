@@ -1,0 +1,59 @@
+.opportunities-hero { position: relative; min-height: 34rem; height: 68svh; max-height: 46rem; display: flex; align-items: flex-end; color: var(--color-ivory); background: var(--color-green); }
+.opportunities-hero > img, .opportunities-hero__overlay { position: absolute; inset: 0; width: 100%; height: 100%; }
+.opportunities-hero > img { object-fit: cover; }
+.opportunities-hero__overlay { background: linear-gradient(90deg, rgb(10 27 21 / 80%), rgb(10 27 21 / 24%)); }
+.opportunities-hero__content { position: relative; padding-bottom: clamp(3.5rem, 7vw, 6rem); }
+.opportunities-hero h1 { max-width: 11ch; margin: .75rem 0 1.25rem; color: inherit; font-size: clamp(3rem, 6vw, 5.75rem); }
+.opportunities-hero__content > p:last-child { max-width: 42rem; margin: 0; color: rgb(247 242 231 / 78%); font-size: 1.05rem; }
+
+.job-opportunities { padding: clamp(4.5rem, 8vw, 7rem) 0; background: var(--color-ivory); }
+.job-opportunities__heading { display: grid; grid-template-columns: .85fr 1.15fr; gap: clamp(3rem, 8vw, 8rem); align-items: end; }
+.job-opportunities h2, .partnership-opportunities h2 { margin: 0; font-size: clamp(2.6rem, 4.5vw, 4.5rem); }
+.job-opportunities__image { height: 19rem; overflow: hidden; }
+.job-opportunities__image img, .partnership-opportunities__image img { width: 100%; height: 100%; object-fit: cover; }
+.job-opportunities__grid { display: grid; grid-template-columns: repeat(4, 1fr); margin-top: clamp(2.75rem, 5vw, 4rem); border-top: 1px solid rgb(37 42 38 / 24%); }
+.job-opportunities__grid article { min-height: 14rem; padding: 2rem clamp(1rem, 2.5vw, 2.25rem); border-right: 1px solid rgb(37 42 38 / 24%); }
+.job-opportunities__grid article:first-child { padding-left: 0; }
+.job-opportunities__grid article:last-child { border-right: 0; }
+.job-opportunities__grid h3 { margin: 0 0 1rem; font-size: 1.55rem; line-height: 1.15; }
+.job-opportunities__grid p { margin: 0; color: var(--color-muted); font-size: .9rem; }
+.opportunities-note { display: grid; grid-template-columns: .7fr 1.3fr; gap: 2rem; margin-top: 2rem; padding: 1.75rem 0 0; border-top: 1px solid var(--color-gold); }
+.opportunities-note h3 { margin: 0; font-size: 1.3rem; }
+.opportunities-note p { margin: 0; color: var(--color-muted); }
+
+.partnership-opportunities { display: grid; grid-template-columns: 1.15fr .85fr; min-height: 36rem; color: var(--color-ivory); background: var(--color-green); }
+.partnership-opportunities__image { min-height: 29rem; overflow: hidden; }
+.partnership-opportunities__content { display: flex; flex-direction: column; justify-content: center; padding: clamp(3.5rem, 6vw, 6rem); }
+.partnership-opportunities h2 { max-width: 10ch; margin-bottom: 1.75rem; color: inherit; }
+.partnership-opportunities__content > p:not(.eyebrow) { max-width: 34rem; margin: 0 0 1.1rem; color: rgb(247 242 231 / 72%); }
+.partnership-opportunities__content > p:last-child { margin-bottom: 0; color: var(--color-ivory); }
+
+@media (max-width: 920px) {
+  .job-opportunities__grid { grid-template-columns: repeat(2, 1fr); }
+  .job-opportunities__grid article:nth-child(2) { border-right: 0; }
+  .job-opportunities__grid article:nth-child(n + 3) { border-top: 1px solid rgb(37 42 38 / 24%); }
+  .job-opportunities__grid article:nth-child(3) { padding-left: 0; }
+  .partnership-opportunities { grid-template-columns: 1fr; min-height: 0; }
+  .partnership-opportunities__image { min-height: 27rem; }
+  .partnership-opportunities__content { padding: 4.5rem 1.5rem; }
+}
+
+@media (max-width: 700px) {
+  .opportunities-hero { min-height: 30rem; height: 60svh; }
+  .job-opportunities__heading { grid-template-columns: 1fr; gap: 2.5rem; }
+  .job-opportunities__image { height: 21rem; }
+  .opportunities-note { grid-template-columns: 1fr; gap: .75rem; }
+}
+
+@media (max-width: 520px) {
+  .opportunities-hero { min-height: 28rem; height: 56svh; }
+  .opportunities-hero__content { padding-bottom: 3rem; }
+  .opportunities-hero h1 { font-size: 2.8rem; }
+  .opportunities-hero__content > p:last-child { font-size: .94rem; }
+  .job-opportunities__image { height: 18rem; }
+  .job-opportunities__grid { grid-template-columns: 1fr; }
+  .job-opportunities__grid article { min-height: 0; padding: 1.75rem 0 2rem; border-right: 0; border-bottom: 1px solid rgb(37 42 38 / 24%); }
+  .job-opportunities__grid article:nth-child(n + 3) { border-top: 0; }
+  .partnership-opportunities__image { min-height: 20rem; }
+  .partnership-opportunities__content { padding: 3.75rem 1rem; }
+}

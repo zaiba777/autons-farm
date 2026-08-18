@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 
-const slides = ['/images/hero-farm-1.png', '/images/hero-farm-2.png']
+const slides = ['/images/five.png', '/images/hero-farm-2.png']
 
 function HeroCarousel() {
   const [current, setCurrent] = useState(0)

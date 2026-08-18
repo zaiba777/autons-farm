@@ -19,7 +19,8 @@
 
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
-body { min-width: 320px; min-height: 100svh; margin: 0; }
+body { min-width: 320px; min-height: 100svh; margin: 0; overflow-x: hidden; }
+body.menu-open { overflow: hidden; }
 button, input, textarea, select { font: inherit; }
 img { display: block; max-width: 100%; }
 h1, h2, h3 {
@@ -55,6 +56,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--color-gold); ou
 
 @media (max-width: 480px) {
   .container { width: min(100% - 2rem, 78rem); }
+  :root { --section-space: 4.75rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
